@@ -28,6 +28,7 @@ Another one of the many security precautions [**OPENAI**](https://openai.com) ha
 >
 > \- [**OPENAI**](https://openai.com)
 
+![seperator](https://user-images.githubusercontent.com/116687416/236694190-e18f3f70-b10a-4619-8e25-e5b5573e5fca.png)
 
 **This chart shows what the script will do:**
 
