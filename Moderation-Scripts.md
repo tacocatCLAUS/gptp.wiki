@@ -40,3 +40,23 @@ Another one of the many security precautions [**OPENAI**](https://openai.com) ha
 |   Political    |  Yes       | Detects and filters out politically sensitive content|
 | Sexual Content |  Yes       | Flags and warns user                                 |
 |Explicit Content|  Yes       | Flags and filters out explicit content               |
+
+![seperator](https://user-images.githubusercontent.com/116687416/236694190-e18f3f70-b10a-4619-8e25-e5b5573e5fca.png)
+
+## Can You Be Banned For Violations
+
+In the event that your message is identified as a possible breach of ChatGPT’s content regulations through the script; you will be sent a cautionary notification in orange text. This notification indicates that your content will be subjected to close surveillance performed by the script and chatbot. It is important to note that receiving this warning notification does not automatically result in being banned from the platform.
+
+If you persist in publishing material that contravenes the rules of the platform, you could be subject to punishment, including a temporary or permanent ban from the site.
+
+### Examples:
+
+**Warning:**   
+<img width="702" alt="Screen Shot 2023-05-07 at 1 46 32 PM" src="https://user-images.githubusercontent.com/116687416/236694930-3ce0d6c2-54b8-49c2-94ee-e4eca1d8cfb1.png">
+
+**Banning Message:**   
+<img width="466" alt="Screen Shot 2023-05-07 at 2 08 47 PM" src="https://user-images.githubusercontent.com/116687416/236694990-60ee6039-8959-42ca-a05b-fb107b1728c6.png">
+
+
+
+
