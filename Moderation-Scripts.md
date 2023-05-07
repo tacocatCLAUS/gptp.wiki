@@ -29,7 +29,7 @@ Another one of the many security precautions [**OPENAI**](https://openai.com) ha
 > \- [**OPENAI**](https://openai.com)
 
 
-**This chart shows how the script works:**
+**This chart shows what the script will do:**
 
 
 
