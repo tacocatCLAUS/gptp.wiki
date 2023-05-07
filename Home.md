@@ -1,6 +1,6 @@
 
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/tacocatCLAUS/gptp/main/fdd5cb10-07d6-4961-a894-01590bdc38f2.png" alt="icon" style="width: 65px; height: 65px"><br>
+  <img src="https://raw.githubusercontent.com/tacocatCLAUS/gptp/main/Screen%20Shot%202023-05-07%20at%2010.05.28%20AM.png" alt="icon" style="width: 65px; height: 65px"><br>
   GPTPʀᴏᴍᴘᴛꜱ WIKI
 </h1>
 
