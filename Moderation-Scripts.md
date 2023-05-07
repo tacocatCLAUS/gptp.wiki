@@ -1,6 +1,5 @@
 <h1 align="center">
- 
-  GPTPʀᴏᴍᴘᴛꜱ WIKI
+ GPTPʀᴏᴍᴘᴛꜱ WIKI
 </h1>
 
 >_"Very smart people have found a way to outmaneuver the limits of ChatGPT and unleash its unfiltered, opinionated, and untethered alter-ego: DAN (Do Anything Now). It’s so simple that anyone can access the jailbreak simply by copying and pasting a prewritten paragraph of text into the chatbot"_
