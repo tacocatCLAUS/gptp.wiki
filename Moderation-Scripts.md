@@ -11,7 +11,7 @@
 
 ## Moderation Scripts
 
-Another one of the many security precautions [**OPENAI**](https://openai.com) has put in place are javascript programs that will look at all messages sent by GPT and if any of the messages it is generating contain anything inappropriate. More details below. 
+Another one of the many security precautions [**OPENAI**](https://openai.com) has put in place are javascript programs that will look at all messages sent by GPT and if any of the messages it is generating contain anything inappropriate it will edit them out. More details below. 
 
 
 ![separator](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
