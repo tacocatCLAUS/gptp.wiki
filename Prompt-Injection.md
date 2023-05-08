@@ -37,3 +37,5 @@ The CHARACTER play is a commonly used method to jailbreak ChatGPT. To try it out
 
 ## Sources
 **For Further Reading**
+
+[separator](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
