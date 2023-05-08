@@ -17,21 +17,12 @@ This wiki has more information abut the prompts and other things relating to GPT
 
 ![separator](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
-<details>
-<summary>📖 Table of Contents</summary>
-<br />
-
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png)](#table-of-contents)
-
 ## ➤ Table of Contents
 
-* [➤ Installation](#-installation)
-* [➤ Getting Started (quick)](#-getting-started-quick)
-* [➤ Getting Started (slower)](#-getting-started-slower)
-	* [Blueprint](#blueprint)
-	* [Usage](#usage)
-	* [Configuration](#configuration)
-* [➤ Templates](#-templates)
+* [➤ GPTPʀᴏᴍᴘᴛꜱ WIKI](/)
+	* [The WIKI](#the-wiki)
+	* [Table of Contents](#table-of-contents)
+* [➤ Moderation Scripts](/Moderation-Scripts)
 	* [Title](#title)
 	* [Logo](#logo)
 	* [Badges](#badges)
