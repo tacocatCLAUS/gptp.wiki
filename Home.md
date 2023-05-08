@@ -21,7 +21,7 @@ This wiki has more information abut the prompts and other things relating to GPT
 
 * [➤ GPTPʀᴏᴍᴘᴛꜱ WIKI](/)
 	* [The WIKI](#the-wiki)
-	* [Table of Contents](#table-of-contents)
+	* [Table of Contents](#-table-of-contents)
 * [➤ Moderation Scripts](/tacocatCLAUS/gptp/wiki/Moderation-Scripts)
 	* [GPTPʀᴏᴍᴘᴛꜱ WIKI](#----gptpʀᴏᴍᴘᴛꜱ-wiki)
 	* [Logo](#moderation-scripts)
