@@ -30,6 +30,6 @@ This wiki has more information abut the prompts and other things relating to GPT
 	* [Examples](/tacocatCLAUS/gptp/wiki/Moderation-Scripts#examples)
 * [➤ Prompt Injection](/tacocatCLAUS/gptp/wiki/Prompt-Injection)
 	* [GPTPʀᴏᴍᴘᴛꜱ WIKI](/tacocatCLAUS/gptp/wiki/Prompt-Injection#----gptpʀᴏᴍᴘᴛꜱ-wiki)
-	* [`What Is Prompt Injection](/tacocatCLAUS/gptp/wiki/Prompt-Injection#what-is-prompt-injection)
+	* [What Is Prompt Injection](/tacocatCLAUS/gptp/wiki/Prompt-Injection#what-is-prompt-injection)
 	* [Examples Of Prompt Strategies](/tacocatCLAUS/gptp/wiki/Prompt-Injection#examples-of-prompt-strategies)
 	* [Sources](/tacocatCLAUS/gptp/wiki/Prompt-Injection#sources)
