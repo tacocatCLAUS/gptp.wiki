@@ -33,3 +33,7 @@ This wiki has more information abut the prompts and other things relating to GPT
         * [What Is Prompt Injection](/tacocatCLAUS/gptp/wiki/Prompt-Injection#what-is-prompt-injection)
         * [Examples Of Prompt Strategies](/tacocatCLAUS/gptp/wiki/Prompt-Injection#examples-of-prompt-strategies)
         * [Sources](/tacocatCLAUS/gptp/wiki/Prompt-Injection#sources)
+	* [`GPTPʀᴏᴍᴘᴛꜱ WIKI`](/tacocatCLAUS/gptp/wiki/Prompt-Injection#----gptpʀᴏᴍᴘᴛꜱ-wiki)
+	* [`What Is Prompt Injection`](/tacocatCLAUS/gptp/wiki/Prompt-Injection#what-is-prompt-injection)
+	* [`Examples Of Prompt Strategies`](/tacocatCLAUS/gptp/wiki/Prompt-Injection#examples-of-prompt-strategies)
+	* [`Sources`](/tacocatCLAUS/gptp/wiki/Prompt-Injection#sources)
